@@ -1,0 +1,3 @@
+BACKEND_API_URL: backend.sainath.online
+component: frontend
+app_location: /usr/share/nginx/html
